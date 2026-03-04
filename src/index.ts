@@ -23,7 +23,7 @@ app.setSerializerCompiler(serializerCompiler);
 await app.register(fastifySwagger, {
   openapi: {
     info: {
-      title: "Bootcamp Treinos API",
+      title: "Bootcamp Treinos API 2026",
       description: "API para gerenciamento de treinos FSC",
       version: "1.0.0",
     },
